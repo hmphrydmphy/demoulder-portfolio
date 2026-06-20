@@ -21,7 +21,7 @@ export default function Navbar() {
       }`}
       style={
         scrolled
-          ? { background: "rgba(15,12,8,0.92)", borderColor: "rgba(242,232,214,0.07)" }
+          ? { background: "rgba(255,255,255,0.85)", borderColor: "rgba(23,19,12,0.08)" }
           : {}
       }
     >
@@ -62,7 +62,7 @@ export default function Navbar() {
         <Link
           href="/contact"
           className="hidden md:inline-flex items-center font-label px-5 py-2.5 transition-opacity duration-200 hover:opacity-85"
-          style={{ background: "var(--accent)", color: "var(--bg)", fontSize: "0.68rem" }}
+          style={{ background: "var(--accent)", color: "#1a1305", fontSize: "0.68rem" }}
         >
           HIRE ME
         </Link>
@@ -92,9 +92,9 @@ export default function Navbar() {
         <div
           className="md:hidden border-t px-6 py-6 flex flex-col gap-5"
           style={{
-            background: "rgba(15,12,8,0.97)",
+            background: "rgba(255,255,255,0.97)",
             backdropFilter: "blur(16px)",
-            borderColor: "rgba(242,232,214,0.07)",
+            borderColor: "rgba(23,19,12,0.08)",
           }}
         >
           {navLinks.map((link) => (
@@ -111,7 +111,7 @@ export default function Navbar() {
           <Link
             href="/contact"
             className="font-label px-5 py-3 text-center mt-2"
-            style={{ background: "var(--accent)", color: "var(--bg)" }}
+            style={{ background: "var(--accent)", color: "#1a1305" }}
             onClick={() => setMenuOpen(false)}
           >
             HIRE ME

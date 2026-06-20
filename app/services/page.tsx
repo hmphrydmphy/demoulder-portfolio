@@ -5,14 +5,14 @@ import { services } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Project management, QA, SOP documentation, workflow design, and operations support — services offered by Humps (Demoulder Humphrey Pimentel).",
+    "Website builds, automation and workflow systems, project management, QA, and SOP documentation — services offered by Humps (Demoulder Humphrey Pimentel).",
 };
 
 const WHO_FOR = [
-  "Founders managing multiple projects without a clear system",
+  "Founders who need a website or landing page that actually converts",
+  "Teams losing hours to manual, repetitive work across disconnected tools",
   "Agencies delivering client work across messy or undefined workflows",
-  "Growing teams that need better operational structure and accountability",
-  "Businesses that have outgrown spreadsheets but haven't set up a real PM system",
+  "Businesses that have outgrown spreadsheets but haven't set up a real system",
   "Companies that need reliable execution support without a full-time hire",
 ];
 
@@ -31,8 +31,9 @@ export default function ServicesPage() {
             HOW I<br />HELP.
           </h1>
           <p style={{ fontSize: "1.05rem", color: "var(--cream-dim)", maxWidth: "560px", lineHeight: 1.8 }}>
-            I work with founders, agencies, and fast-moving teams who need reliable project management,
-            cleaner operations, and better execution — delivered remotely with full accountability.
+            I work with founders, agencies, and fast-moving teams across three things: building
+            websites, automating the busywork, and managing projects end to end — delivered
+            remotely with full accountability.
           </p>
         </div>
       </div>

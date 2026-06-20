@@ -12,10 +12,10 @@ import {
 
 const TOOLS = [
   { Icon: SiJira,   name: "Jira",   color: "#2684FF" },
-  { Icon: SiNotion, name: "Notion", color: "#e8e0cc" },
+  { Icon: SiNotion, name: "Notion", color: "#0f0c08" },
   { Icon: SiAsana,  name: "Asana",  color: "#F06A6A" },
   { Icon: SiTrello, name: "Trello", color: "#0079BF" },
-  { Icon: SiSlack,  name: "Slack",  color: "#e8b96e" },
+  { Icon: SiSlack,  name: "Slack",  color: "#4A154B" },
   { Icon: SiFigma,  name: "Figma",  color: "#F24E1E" },
 ];
 
@@ -65,7 +65,7 @@ export default function Hero() {
               className="font-label block mb-3 animate-fade-up delay-100"
               style={{ color: "var(--accent)", fontSize: "0.7rem" }}
             >
-              Technical PM · QA Engineer · Operations Builder
+              Websites · Automations · Project Management
             </span>
 
             {/* Name */}
@@ -96,9 +96,9 @@ export default function Hero() {
                 lineHeight: 1.8,
               }}
             >
-              I bring structure, clarity, and execution to fast-moving teams.
-              Based in the Philippines — working remotely with founders, agencies,
-              and growing businesses worldwide.
+              I build the websites, automations, and project systems that fast-moving
+              teams run on. Based in the Philippines — working remotely with founders,
+              agencies, and growing businesses worldwide.
             </p>
 
             {/* CTAs */}

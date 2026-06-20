@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
-/* ── Design Tokens ── */
+/* ── Design Tokens ── (light / minimalist) */
 :root {
-  --bg: #0f0c08;
-  --surface: #161108;
-  --surface-2: #1e1810;
-  --cream: #f2e8d6;                         /* warm ivory — primary text */
-  --cream-dim: rgba(242, 232, 214, 0.58);   /* secondary text */
-  --accent: #e8900a;                         /* warm amber/gold */
+  --bg: #ffffff;                             /* page background — clean white */
+  --surface: #f7f5f1;                        /* warm off-white — card sections */
+  --surface-2: #efece4;                      /* slightly deeper surface */
+  --cream: #17130c;                          /* warm near-black — primary text */
+  --cream-dim: rgba(23, 19, 12, 0.62);       /* secondary text */
+  --accent: #e8900a;                         /* warm amber/gold — feature panels & highlights */
   --accent-dim: rgba(232, 144, 10, 0.10);
-  --dim: #7a6545;                            /* muted warm */
-  --border: rgba(242, 232, 214, 0.07);
-  --border-accent: rgba(232, 144, 10, 0.28);
+  --dim: rgba(23, 19, 12, 0.42);             /* muted tertiary text */
+  --border: rgba(23, 19, 12, 0.10);
+  --border-accent: rgba(232, 144, 10, 0.45);
 }
 
 @theme inline {
@@ -33,7 +33,7 @@
 }
 
 /* ── Base ── */
-html { scroll-behavior: smooth; background: #0f0c08; }
+html { scroll-behavior: smooth; background: #ffffff; }
 
 body {
   background: var(--bg);
@@ -102,8 +102,9 @@ body {
 .float-c { animation: float-c var(--dur, 8s) ease-in-out infinite; }
 
 /* ── Buttons ── */
+/* Primary = solid ink on white (minimalist) */
 .btn-primary {
-  background: var(--accent);
+  background: var(--cream);
   color: var(--bg);
   font-family: var(--font-space-mono), monospace;
   font-size: 0.72rem;
@@ -115,22 +116,24 @@ body {
 }
 .btn-primary:hover { opacity: 0.85; }
 
+/* Ghost = ink outline that fills on hover */
 .btn-ghost {
-  border: 1px solid var(--border-accent);
-  color: var(--accent);
+  border: 1px solid rgba(23, 19, 12, 0.25);
+  color: var(--cream);
   font-family: var(--font-space-mono), monospace;
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   padding: 0.9rem 2rem;
-  transition: background 0.2s, color 0.2s;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
   display: inline-block;
 }
-.btn-ghost:hover { background: var(--accent); color: var(--bg); }
+.btn-ghost:hover { background: var(--cream); color: var(--bg); border-color: var(--cream); }
 
+/* Accent = warm gold fill, dark ink label */
 .btn-accent {
   background: var(--accent);
-  color: var(--bg);
+  color: #1a1305;
   font-family: var(--font-space-mono), monospace;
   font-size: 0.72rem;
   letter-spacing: 0.14em;
@@ -142,7 +145,7 @@ body {
 .btn-accent:hover { opacity: 0.9; }
 
 .btn-red {
-  background: var(--accent);
+  background: var(--cream);
   color: var(--bg);
   font-family: var(--font-space-mono), monospace;
   font-size: 0.72rem;
@@ -266,8 +269,8 @@ body {
 /* ── Scrollbar ── */
 ::-webkit-scrollbar       { width: 3px; }
 ::-webkit-scrollbar-track { background: var(--bg); }
-::-webkit-scrollbar-thumb { background: #3a2e1e; }
+::-webkit-scrollbar-thumb { background: rgba(23, 19, 12, 0.22); }
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
 
 /* ── Text selection ── */
-::selection { background: var(--accent); color: var(--bg); }
+::selection { background: var(--accent); color: #1a1305; }

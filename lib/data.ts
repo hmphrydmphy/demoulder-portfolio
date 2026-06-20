@@ -115,12 +115,12 @@ export const results = [
 ];
 
 export const skills = [
-  { label: "Content Strategy", level: 90 },
-  { label: "Project Management", level: 88 },
-  { label: "Digital Marketing", level: 85 },
-  { label: "Quality Assurance", level: 82 },
-  { label: "E-commerce Ops", level: 79 },
-  { label: "Web Development", level: 75 },
+  { label: "Project Management", level: 92 },
+  { label: "Web Development & Design", level: 86 },
+  { label: "Automation & Workflows", level: 84 },
+  { label: "Quality Assurance (Manual & Automated)", level: 88 },
+  { label: "SOP & Process Documentation", level: 85 },
+  { label: "Digital Marketing & Campaigns", level: 82 },
 ];
 
 export const experience = [

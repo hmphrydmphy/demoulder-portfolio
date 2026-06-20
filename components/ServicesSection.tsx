@@ -21,8 +21,8 @@ export default function ServicesSection() {
           </div>
           <div className="max-w-sm">
             <p style={{ fontSize: "0.95rem", color: "var(--cream-dim)", lineHeight: 1.75 }}>
-              I work best with founders, agencies, and teams that need reliable operational
-              and project management support — remote, structured, and execution-focused.
+              From building your website to automating your workflows to managing the whole
+              project — I help founders, agencies, and teams ship faster with less chaos.
             </p>
             <Link href="/services" className="btn-ghost mt-6 inline-block">
               All Services
