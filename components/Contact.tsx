@@ -1,11 +1,21 @@
 "use client";
 
+import ContactForm from "./ContactForm";
+import {
+  FaLinkedinIn,
+  FaWhatsapp,
+  FaInstagram,
+  FaTiktok,
+  FaEnvelope,
+} from "react-icons/fa";
+
 export default function Contact() {
-  const links = [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/dhpimentel/" },
-    { label: "WhatsApp", href: "https://wa.me/639762608875" },
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "TikTok", href: "https://tiktok.com" },
+  const social = [
+    { Icon: FaLinkedinIn, href: "https://www.linkedin.com/in/dhpimentel/", label: "LinkedIn" },
+    { Icon: FaWhatsapp, href: "https://wa.me/639762608875", label: "WhatsApp" },
+    { Icon: FaInstagram, href: "https://instagram.com", label: "Instagram" },
+    { Icon: FaTiktok, href: "https://tiktok.com", label: "TikTok" },
+    { Icon: FaEnvelope, href: "mailto:hmphrydmphy@gmail.com", label: "Email" },
   ];
 
   return (
@@ -16,14 +26,15 @@ export default function Contact() {
 
         <div className="grid md:grid-cols-2 gap-20 items-start">
 
-          {/* Left */}
+          {/* Left — heading + direct contact info */}
           <div className="reveal">
             <span className="font-label block mb-6" style={{ color: "var(--accent)" }}>Get in touch</span>
             <h2 className="font-display mb-8" style={{ fontSize: "clamp(3.5rem, 9vw, 8rem)", lineHeight: 0.88, color: "var(--cream)" }}>
               LET&apos;S<br />BUILD<br />SOMETHING.
             </h2>
             <p className="leading-relaxed max-w-sm mb-10" style={{ fontSize: "1rem", color: "var(--cream-dim)" }}>
-              Whether you need a project manager, a content strategist, or someone who can do both — I&apos;m available and ready.
+              Need a website built, your operations automated, or a steady hand managing the project?
+              Drop me a message — or reach out directly below.
             </p>
 
             <div className="flex flex-col gap-4">
@@ -49,60 +60,56 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Right */}
+          {/* Right — working contact form */}
           <div className="reveal">
-            <div className="p-10 mb-6" style={{ border: "1px solid var(--border)", background: "var(--bg)" }}>
-              <span className="font-label block mb-4" style={{ fontSize: "0.62rem", color: "var(--dim)" }}>Email</span>
-              <a
-                href="mailto:hmphrydmphy@gmail.com"
-                className="font-display block transition-colors"
-                style={{ fontSize: "clamp(1.2rem, 2.2vw, 1.7rem)", lineHeight: 1.15, color: "var(--cream)" }}
-                onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--accent)")}
-                onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream)")}
-              >
-                hmphrydmphy@gmail.com
-              </a>
-            </div>
-
-            <div className="flex flex-col sm:flex-row gap-3 mb-10">
-              <a href="mailto:hmphrydmphy@gmail.com" className="btn-red flex-1 text-center">Send an Email</a>
-              <a href="https://wa.me/639762608875" target="_blank" rel="noopener noreferrer" className="btn-ghost flex-1 text-center">WhatsApp Me</a>
-            </div>
-
-            <div className="flex flex-wrap gap-2">
-              {links.map((s) => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-label transition-colors px-4 py-2.5"
-                  style={{ border: "1px solid var(--border)", fontSize: "0.62rem", color: "var(--cream-dim)" }}
-                  onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLElement).style.borderColor = "var(--border-accent)";
-                    (e.currentTarget as HTMLElement).style.color = "var(--accent)";
-                  }}
-                  onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.borderColor = "var(--border)";
-                    (e.currentTarget as HTMLElement).style.color = "var(--cream-dim)";
-                  }}
-                >
-                  {s.label}
-                </a>
-              ))}
-            </div>
+            <span className="font-label block mb-5" style={{ fontSize: "0.62rem", color: "var(--dim)" }}>
+              Send a message
+            </span>
+            <ContactForm />
           </div>
 
         </div>
 
         {/* Footer */}
-        <div className="rule mt-20 mb-8" />
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="rule mt-20 mb-10" />
+        <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-end gap-0.5">
             <span className="font-display text-xl tracking-widest" style={{ color: "var(--cream)" }}>HUMPS</span>
             <span className="font-display text-2xl" style={{ lineHeight: 1, color: "var(--accent)" }}>.</span>
           </div>
-          <span className="font-label" style={{ fontSize: "0.62rem", color: "var(--dim)" }}>
+
+          {/* Social icons */}
+          <div className="flex items-center gap-3">
+            {social.map(({ Icon, href, label }) => (
+              <a
+                key={label}
+                href={href}
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                aria-label={label}
+                className="flex items-center justify-center transition-colors"
+                style={{
+                  width: "40px",
+                  height: "40px",
+                  border: "1px solid var(--border)",
+                  borderRadius: "9999px",
+                  color: "var(--cream-dim)",
+                }}
+                onMouseEnter={(e) => {
+                  (e.currentTarget as HTMLElement).style.borderColor = "var(--border-accent)";
+                  (e.currentTarget as HTMLElement).style.color = "var(--accent)";
+                }}
+                onMouseLeave={(e) => {
+                  (e.currentTarget as HTMLElement).style.borderColor = "var(--border)";
+                  (e.currentTarget as HTMLElement).style.color = "var(--cream-dim)";
+                }}
+              >
+                <Icon size={15} />
+              </a>
+            ))}
+          </div>
+
+          <span className="font-label text-center md:text-right" style={{ fontSize: "0.62rem", color: "var(--dim)" }}>
             © {new Date().getFullYear()} Demoulder Humphrey Pimentel · Rodriguez, Rizal, Philippines
           </span>
         </div>
