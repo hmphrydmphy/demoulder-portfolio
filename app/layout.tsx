@@ -50,10 +50,10 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Demoulder Humphrey Pimentel" }],
   creator: "Demoulder Humphrey Pimentel",
-  // metadataBase is the root URL used to resolve relative Open Graph image paths.
-  // Update this to your real domain before deploying.
+  // metadataBase is the root URL used to resolve canonical + Open Graph URLs.
+  // Override per-environment with NEXT_PUBLIC_SITE_URL if the domain changes.
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://humphreypimentel.com"
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://humps.pro"
   ),
   openGraph: {
     type: "website",
