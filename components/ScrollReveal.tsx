@@ -15,7 +15,7 @@ export default function ScrollReveal() {
       { threshold: 0.12 }
     );
 
-    const elements = document.querySelectorAll(".reveal");
+    const elements = document.querySelectorAll(".reveal, .reveal-stagger");
     elements.forEach((el) => observer.observe(el));
 
     return () => observer.disconnect();

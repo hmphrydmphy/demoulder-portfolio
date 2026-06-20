@@ -3,6 +3,7 @@ import { Bebas_Neue, DM_Sans, Space_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import ScrollReveal from "@/components/ScrollReveal";
+import SmoothScroll from "@/components/SmoothScroll";
 
 const bebasNeue = Bebas_Neue({
   weight: "400",
@@ -89,6 +90,7 @@ export default function RootLayout({
       className={`${bebasNeue.variable} ${dmSans.variable} ${spaceMono.variable}`}
     >
       <body suppressHydrationWarning>
+        <SmoothScroll />
         <Navbar />
         <ScrollReveal />
         {children}

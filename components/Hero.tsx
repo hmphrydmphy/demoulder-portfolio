@@ -60,35 +60,30 @@ export default function Hero() {
               </span>
             </div>
 
-            {/* Role */}
+            {/* Eyebrow */}
             <span
               className="font-label block mb-3 animate-fade-up delay-100"
               style={{ color: "var(--accent)", fontSize: "0.7rem" }}
             >
-              Websites · Automations · Project Management
+              What I do
             </span>
 
-            {/* Name */}
+            {/* Value statement */}
             <h1
               className="font-display animate-fade-up delay-100"
               style={{
-                fontSize: "clamp(5rem, 13vw, 11rem)",
+                fontSize: "clamp(3.5rem, 9vw, 7.5rem)",
                 color: "var(--cream)",
-                lineHeight: 0.88,
+                lineHeight: 0.9,
               }}
             >
-              HUMPS
+              BUILD<span style={{ color: "var(--accent)" }}>.</span><br />
+              AUTOMATE<span style={{ color: "var(--accent)" }}>.</span><br />
+              DELIVER<span style={{ color: "var(--accent)" }}>.</span>
             </h1>
 
             <p
-              className="font-label animate-fade-up delay-200 mt-3 mb-2"
-              style={{ color: "var(--dim)", fontSize: "0.65rem" }}
-            >
-              Demoulder Humphrey Pimentel
-            </p>
-
-            <p
-              className="animate-fade-up delay-300 mt-5 mb-10 max-w-md"
+              className="animate-fade-up delay-300 mt-6 mb-10 max-w-md"
               style={{
                 color: "var(--cream-dim)",
                 fontSize: "1rem",
@@ -190,12 +185,6 @@ export default function Hero() {
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Scroll hint */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-fade-up delay-600">
-        <span className="font-label" style={{ fontSize: "0.6rem", color: "var(--dim)" }}>scroll</span>
-        <div className="w-px h-10" style={{ background: "linear-gradient(to bottom, var(--accent), transparent)" }} />
       </div>
     </section>
   );

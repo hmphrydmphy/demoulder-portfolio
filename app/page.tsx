@@ -1,3 +1,4 @@
+import HeroIntro from "@/components/HeroIntro";
 import Hero from "@/components/Hero";
 import ProofStrip from "@/components/ProofStrip";
 import AboutSnapshot from "@/components/AboutSnapshot";
@@ -12,6 +13,7 @@ import Contact from "@/components/Contact";
 export default function HomePage() {
   return (
     <main>
+      <HeroIntro />
       <Hero />
       <ProofStrip />
       <AboutSnapshot />

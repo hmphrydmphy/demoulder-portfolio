@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { services } from "@/lib/services";
+import { offers } from "@/lib/offers";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -35,6 +36,42 @@ export default function ServicesPage() {
             websites, automating the busywork, and managing projects end to end — delivered
             remotely with full accountability.
           </p>
+        </div>
+      </div>
+
+      {/* Featured offers — dedicated landing pages */}
+      <div className="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b" style={{ borderColor: "var(--border)" }}>
+        <span className="font-label block mb-10" style={{ color: "var(--accent)", fontSize: "0.68rem" }}>
+          Popular Offers
+        </span>
+        <div className="grid md:grid-cols-2 gap-px" style={{ background: "var(--border)" }}>
+          {offers.map((offer) => (
+            <Link
+              key={offer.slug}
+              href={`/services/${offer.slug}`}
+              className="project-card group p-10 flex flex-col"
+              style={{ background: "var(--bg)" }}
+            >
+              <span className="font-label mb-4" style={{ fontSize: "0.6rem", color: "var(--accent)" }}>
+                {offer.eyebrow}
+              </span>
+              <h3
+                className="font-display mb-4"
+                style={{ fontSize: "1.7rem", lineHeight: 1.05, color: "var(--cream)" }}
+              >
+                {offer.headline}
+              </h3>
+              <p className="mb-8" style={{ fontSize: "0.92rem", color: "var(--cream-dim)", lineHeight: 1.65 }}>
+                {offer.subhead}
+              </p>
+              <span
+                className="font-label arrow-hint mt-auto"
+                style={{ fontSize: "0.62rem", color: "var(--accent)" }}
+              >
+                Learn more →
+              </span>
+            </Link>
+          ))}
         </div>
       </div>
 
