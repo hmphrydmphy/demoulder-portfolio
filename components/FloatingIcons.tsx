@@ -26,13 +26,13 @@ const ICONS: {
   delay: string;
 }[] = [
   { Icon: SiJira,     color: "#2684FF", size: 38, top: "14%", right: "38%", variant: "float-a", dur: "9s",  delay: "0s"    },
-  { Icon: SiNotion,   color: "#e8e0cc", size: 30, top: "62%", left:  "5%",  variant: "float-b", dur: "12s", delay: "-4s"   },
+  { Icon: SiNotion,   color: "#0f0c08", size: 30, top: "62%", left:  "5%",  variant: "float-b", dur: "12s", delay: "-4s"   },
   { Icon: SiAsana,    color: "#F06A6A", size: 32, top: "78%", right: "22%", variant: "float-a", dur: "10s", delay: "-2s"   },
   { Icon: SiTrello,   color: "#0079BF", size: 28, top: "30%", left:  "3%",  variant: "float-c", dur: "8s",  delay: "-1s"   },
-  { Icon: SiSlack,    color: "#e8b96e", size: 34, top: "50%", right: "5%",  variant: "float-b", dur: "11s", delay: "-5s"   },
+  { Icon: SiSlack,    color: "#4A154B", size: 34, top: "50%", right: "5%",  variant: "float-b", dur: "11s", delay: "-5s"   },
   { Icon: SiFigma,    color: "#F24E1E", size: 30, top: "20%", right: "12%", variant: "float-c", dur: "13s", delay: "-3s"   },
   { Icon: SiShopify,  color: "#96BF48", size: 28, top: "85%", left:  "18%", variant: "float-a", dur: "9.5s",delay: "-6s"   },
-  { Icon: SiGithub,   color: "#e8e0cc", size: 32, top: "42%", right: "30%", variant: "float-b", dur: "10s", delay: "-7s"   },
+  { Icon: SiGithub,   color: "#0f0c08", size: 32, top: "42%", right: "30%", variant: "float-b", dur: "10s", delay: "-7s"   },
 ];
 
 export default function FloatingIcons() {

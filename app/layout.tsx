@@ -3,6 +3,7 @@ import { Bebas_Neue, DM_Sans, Space_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import ScrollReveal from "@/components/ScrollReveal";
+import SmoothScroll from "@/components/SmoothScroll";
 
 const bebasNeue = Bebas_Neue({
   weight: "400",
@@ -27,25 +28,25 @@ const spaceMono = Space_Mono({
 export const metadata: Metadata = {
   // %s is replaced by each page's own title via the template
   title: {
-    default: "Humps — Technical Project Manager & QA Engineer",
+    default: "Humps — Websites, Automations & Project Management",
     template: "%s | Humps",
   },
   description:
-    "Demoulder Humphrey Pimentel (Humps) — Remote Project Manager and QA Engineer helping founders, agencies, and growing teams build better systems, improve operations, and deliver with consistency.",
+    "Demoulder Humphrey Pimentel (Humps) — I build websites, automate workflows, and manage projects end to end for founders, agencies, and growing teams. Remote, structured, and execution-focused.",
   keywords: [
     "Humps",
     "Demoulder Humphrey Pimentel",
     "Demoulder Humphrey",
+    "Web Developer Philippines",
+    "Landing Page Developer",
+    "Automation Specialist",
+    "GoHighLevel Specialist",
+    "Workflow Automation",
     "Project Manager Philippines",
     "Remote Project Manager Philippines",
     "Technical Project Manager",
     "QA Engineer Philippines",
     "SOP Specialist",
-    "Workflow Documentation",
-    "Operations Support",
-    "Project Management System Setup",
-    "Remote Project Manager",
-    "Workflow and SOP Specialist",
   ],
   authors: [{ name: "Demoulder Humphrey Pimentel" }],
   creator: "Demoulder Humphrey Pimentel",
@@ -57,16 +58,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Humps — Technical Project Manager & QA Engineer",
+    title: "Humps — Websites, Automations & Project Management",
     description:
-      "I help founders, agencies, and growing teams build better systems, manage projects, and deliver with confidence.",
+      "I build websites, automate workflows, and manage projects end to end for founders, agencies, and growing teams.",
     siteName: "Humps — Demoulder Humphrey Pimentel",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Humps — Technical Project Manager & QA Engineer",
+    title: "Humps — Websites, Automations & Project Management",
     description:
-      "Remote Project Manager and QA Engineer helping teams build better systems and deliver better outcomes.",
+      "Websites, automations, and project management — delivered remotely with full accountability.",
   },
   robots: {
     index: true,
@@ -89,6 +90,7 @@ export default function RootLayout({
       className={`${bebasNeue.variable} ${dmSans.variable} ${spaceMono.variable}`}
     >
       <body suppressHydrationWarning>
+        <SmoothScroll />
         <Navbar />
         <ScrollReveal />
         {children}

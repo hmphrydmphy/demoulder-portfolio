@@ -33,7 +33,7 @@ export default function CTABanner() {
               style={{
                 fontSize: "clamp(3rem, 7vw, 6.5rem)",
                 lineHeight: 0.9,
-                color: "var(--bg)",
+                color: "#1a1305",
               }}
             >
               LET&apos;S BUILD<br />SOMETHING<br />THAT WORKS.
@@ -50,8 +50,8 @@ export default function CTABanner() {
                 maxWidth: "380px",
               }}
             >
-              If your team needs structure, better workflows, or reliable project management
-              — I&apos;m available and ready to start.
+              Whether you need a website built, your operations automated, or a steady hand
+              managing the project — I&apos;m available and ready to start.
             </p>
 
             <div className="flex flex-wrap gap-3">
@@ -78,8 +78,8 @@ export default function CTABanner() {
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  border: "1px solid rgba(15,12,8,0.35)",
-                  color: "var(--bg)",
+                  border: "1px solid rgba(26,19,5,0.4)",
+                  color: "#1a1305",
                   fontFamily: "var(--font-space-mono)",
                   fontSize: "0.7rem",
                   letterSpacing: "0.13em",
