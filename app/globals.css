@@ -128,6 +128,99 @@ body {
 .float-b { animation: float-b var(--dur, 11s) ease-in-out infinite; }
 .float-c { animation: float-c var(--dur, 8s) ease-in-out infinite; }
 
+/* ═══════════════════════════════════════════════════════════════
+   "For You" — a private, heartfelt scroll page (warm & romantic)
+   ═══════════════════════════════════════════════════════════════ */
+.fy-root {
+  background:
+    radial-gradient(1200px 600px at 50% -10%, rgba(232,144,10,0.10), transparent 60%),
+    linear-gradient(180deg, #fffaf3 0%, #ffffff 45%, #fff8ef 100%);
+  color: #17130c;
+  overflow-x: hidden;
+}
+.fy-screen {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+  gap: 1rem;
+}
+.fy-glow {
+  position: absolute;
+  top: 40%; left: 50%;
+  width: 620px; height: 620px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(232,144,10,0.16), transparent 68%);
+  pointer-events: none;
+  z-index: 0;
+}
+.fy-glow-2 { background: radial-gradient(circle, rgba(232,144,10,0.22), transparent 66%); }
+.fy-screen > *:not(.fy-glow) { position: relative; z-index: 1; }
+
+.fy-eyebrow {
+  font-family: var(--font-space-mono), monospace;
+  font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: #e8900a;
+}
+.fy-title {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: clamp(4rem, 15vw, 9rem);
+  line-height: 0.84; letter-spacing: 0.01em; color: #17130c;
+}
+.fy-lead { font-size: clamp(1.15rem, 2.6vw, 1.7rem); line-height: 1.6; max-width: 40rem; }
+.fy-lead-dim { font-size: clamp(0.95rem, 2vw, 1.2rem); color: rgba(23,19,12,0.55); max-width: 34rem; }
+
+.fy-num {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: clamp(3rem, 9vw, 6rem); color: #e8900a; line-height: 1;
+}
+.fy-h {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: clamp(2.8rem, 8vw, 6rem); line-height: 0.95; color: #17130c;
+}
+.fy-body { font-size: clamp(1.1rem, 2.4vw, 1.5rem); line-height: 1.75; max-width: 40rem; color: rgba(23,19,12,0.82); }
+.fy-body-accent { font-size: clamp(1.1rem, 2.4vw, 1.5rem); color: #e8900a; font-style: italic; }
+
+.fy-quiet { min-height: 70vh; }
+.fy-whisper {
+  font-family: var(--font-space-mono), monospace;
+  font-size: 0.8rem; letter-spacing: 0.3em; text-transform: lowercase;
+  color: rgba(23,19,12,0.30);
+}
+
+.fy-end { min-height: 100vh; }
+.fy-end-h {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: clamp(2.6rem, 7vw, 5.5rem); line-height: 1.0; color: #17130c;
+}
+.fy-accent { color: #e8900a; }
+.fy-end-body { font-size: clamp(1.15rem, 2.6vw, 1.7rem); color: rgba(23,19,12,0.8); }
+.fy-end-love {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: clamp(2rem, 6vw, 4rem); color: #e8900a; margin-top: 1rem;
+}
+
+.fy-scroll {
+  margin-top: 2rem; display: flex; flex-direction: column; align-items: center; gap: 0.75rem;
+  font-family: var(--font-space-mono), monospace; font-size: 0.62rem; letter-spacing: 0.2em;
+  text-transform: uppercase; color: rgba(23,19,12,0.4);
+}
+.fy-line { width: 1px; height: 3rem; background: linear-gradient(to bottom, #e8900a, transparent); }
+
+/* Gentle reveal */
+.fy-reveal {
+  opacity: 0; transform: translateY(26px);
+  transition: opacity 1.2s cubic-bezier(0.16,1,0.3,1), transform 1.3s cubic-bezier(0.16,1,0.3,1);
+}
+.fy-reveal.fy-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .fy-reveal { opacity: 1; transform: none; transition: none; }
+}
+
 /* ── Form fields ── */
 .field {
   width: 100%;
