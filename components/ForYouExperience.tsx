@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 
 /**
- * A private, heartfelt scroll experience — a hidden note for someone special.
+ * A private, heartfelt scroll experience: a hidden note for someone special.
  * Uses its own IntersectionObserver so the gentle reveals work even when the
  * page is reached via client-side navigation from the header.
  */
@@ -52,7 +52,7 @@ export default function ForYouExperience() {
           {"Close your eyes for a second… take one deep breath… and smile."}
         </p>
         <p className="fy-lead-dim fy-reveal">
-          {"(Okay — open them, and read Number 1 first.) 💛"}
+          {"(Okay, open them, and read Number 1 first.) 💛"}
         </p>
         <div className="fy-scroll fy-reveal" aria-hidden="true">
           <span>scroll slowly</span>
@@ -60,28 +60,12 @@ export default function ForYouExperience() {
         </div>
       </section>
 
-      {/* ── The Rose ── */}
-      <section className="fy-screen">
-        <div className="fy-glow" aria-hidden="true" />
-        <span className="fy-eyebrow fy-reveal">🌹&nbsp; The Rose</span>
-        <h2 className="fy-h fy-reveal">Why I gave you<br />this rose today.</h2>
-        <p className="fy-body fy-reveal">
-          {"Not for any special reason — just today, because I want you to know something I don't say enough: I am always proud of you."}
-        </p>
-        <p className="fy-body fy-reveal">
-          {"I see how hard you work, and how you do a great job every single day — even on the ordinary ones, even when no one's clapping. It never goes unnoticed by me."}
-        </p>
-        <p className="fy-body-accent fy-reveal">
-          {"A rose fades, but how proud I am of you never will. 🤍"}
-        </p>
-      </section>
-
       {/* ── 01 ── */}
       <section className="fy-screen">
         <span className="fy-num fy-reveal">01</span>
         <h2 className="fy-h fy-reveal">Pray &amp; be thankful.</h2>
         <p className="fy-body fy-reveal">
-          {"Pray, and be thankful for everything you have right now. Then pray for everything you want — every goal, every dream, no matter how long it takes to reach it."}
+          {"Pray, and be thankful for everything you have right now. Then pray for everything you want. Every goal, every dream, no matter how long it takes to reach it."}
         </p>
         <p className="fy-body-accent fy-reveal">{"Just pray. 🙏"}</p>
       </section>
@@ -91,7 +75,7 @@ export default function ForYouExperience() {
         <span className="fy-num fy-reveal">02</span>
         <h2 className="fy-h fy-reveal">I love you.</h2>
         <p className="fy-body fy-reveal">
-          {"Always remember that I love you. Always — no matter what, no matter where, no matter how the day went."}
+          {"Always remember that I love you. Always. No matter what, no matter where, no matter how the day went."}
         </p>
         <p className="fy-body-accent fy-reveal">{"I love you. 💛"}</p>
       </section>
@@ -101,7 +85,7 @@ export default function ForYouExperience() {
         <span className="fy-num fy-reveal">03</span>
         <h2 className="fy-h fy-reveal">Thank you.</h2>
         <p className="fy-body fy-reveal">
-          {"Thank you for always taking care of us — for everything you do, seen and unseen, the big things and the little ones you think I never notice."}
+          {"Thank you for always taking care of us, for everything you do, seen and unseen, the big things and the little ones you think I never notice."}
         </p>
         <p className="fy-body-accent fy-reveal">{"I notice. 🤍"}</p>
       </section>
@@ -122,8 +106,8 @@ export default function ForYouExperience() {
         <div className="fy-glow fy-glow-2" aria-hidden="true" />
         <span className="fy-eyebrow fy-reveal">♥ &nbsp;One last thing</span>
         <h2 className="fy-end-h fy-reveal">
-          Now… go to my laptop —<br />
-          <span className="fy-accent">the Legion.</span>
+          Now… go to my laptop.<br />
+          <span className="fy-accent">The Legion.</span>
         </h2>
         <p className="fy-end-body fy-reveal">{"Look at the back. 🤍"}</p>
         <p className="fy-end-love fy-reveal">I love you.</p>
