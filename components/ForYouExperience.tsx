@@ -60,6 +60,22 @@ export default function ForYouExperience() {
         </div>
       </section>
 
+      {/* ── The Rose ── */}
+      <section className="fy-screen">
+        <div className="fy-glow" aria-hidden="true" />
+        <span className="fy-eyebrow fy-reveal">🌹&nbsp; The Rose</span>
+        <h2 className="fy-h fy-reveal">Why I gave you<br />this rose today.</h2>
+        <p className="fy-body fy-reveal">
+          {"Not for any special reason — just today, because I want you to know something I don't say enough: I am always proud of you."}
+        </p>
+        <p className="fy-body fy-reveal">
+          {"I see how hard you work, and how you do a great job every single day — even on the ordinary ones, even when no one's clapping. It never goes unnoticed by me."}
+        </p>
+        <p className="fy-body-accent fy-reveal">
+          {"A rose fades, but how proud I am of you never will. 🤍"}
+        </p>
+      </section>
+
       {/* ── 01 ── */}
       <section className="fy-screen">
         <span className="fy-num fy-reveal">01</span>
