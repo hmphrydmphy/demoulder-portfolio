@@ -169,7 +169,7 @@ body {
 .fy-title {
   font-family: var(--font-bebas), sans-serif;
   font-size: clamp(4rem, 15vw, 9rem);
-  line-height: 0.84; letter-spacing: 0.01em; color: #17130c;
+  line-height: 0.84; letter-spacing: 0.01em; color: #e11d48; /* rose red */
 }
 .fy-lead { font-size: clamp(1.15rem, 2.6vw, 1.7rem); line-height: 1.6; max-width: 40rem; }
 .fy-lead-dim { font-size: clamp(0.95rem, 2vw, 1.2rem); color: rgba(23,19,12,0.55); max-width: 34rem; }
