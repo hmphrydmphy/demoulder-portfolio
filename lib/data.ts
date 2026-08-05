@@ -4,7 +4,6 @@ export const navLinks = [
   { label: "About", href: "/about" },
   { label: "Resume", href: "/resume" },
   { label: "Contact", href: "/contact" },
-  { label: "For You", href: "/for-you" },
 ];
 
 export const heroStats = [
